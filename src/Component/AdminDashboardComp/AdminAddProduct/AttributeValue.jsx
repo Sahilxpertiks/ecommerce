@@ -20,6 +20,7 @@ const AttributeValue = () => {
     { id: "a3", value: "5 Ltr" },
     { id: "a4", value: "10 Ltr" },
   ];
+  
   const { id } = useParams();
   const { attributes } = useSelector((state) => state.attributes);
   const [showAttrModal, setShowAttrModal] = useState(false);
