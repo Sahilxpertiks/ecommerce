@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: #f1f3f6;
+}
+.slick-dots li button:before {
+  font-size: 0.8rem !important;
+  color: #9ca3af; /* Tailwind's text-gray-400 */
+  opacity: 0.8;
+}
+
+.slick-dots li.slick-active button:before {
+  color: #d10024 !important;
+  opacity: 1;
+}

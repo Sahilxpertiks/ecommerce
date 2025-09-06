@@ -1,0 +1,28 @@
+[
+    {
+      "title": "Laptop",
+      "subtitle": "Collection",
+      "img": "https://themewagon.github.io/electro/img/product01.png",
+      "link": "/laptop"
+    },
+    {
+      "title": "Accessories",
+      "subtitle": "Collection",
+      "img": "https://themewagon.github.io/electro/img/product02.png",
+      "link": "/accessories"
+    },
+    {
+      "title": "Cameras",
+      "subtitle": "Collection",
+      "img": "https://themewagon.github.io/electro/img/product01.png",
+      "link": "/cameras"
+
+    },
+    {
+      "title": "Smartphones",
+      "subtitle": "Collection",
+      "img": "https://themewagon.github.io/electro/img/product02.png",
+      "link": "/smartphones"
+    }
+  ]
+  

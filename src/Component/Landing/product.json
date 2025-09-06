@@ -1,0 +1,45 @@
+[
+    {
+      "id": 1,
+      "img": "https://themewagon.github.io/electro/img/product02.png",
+      "name": "Product name goes here",
+      "price": 980,
+      "oldPrice": 990
+    },
+    {
+      "id": 2,
+      "img": "https://themewagon.github.io/electro/img/product01.png",
+      "name": "Product name goes here",
+      "price": 980,
+      "oldPrice": 990
+    },
+    {
+      "id": 3,
+      "img": "https://themewagon.github.io/electro/img/product01.png",
+      "name": "Product name goes here",
+      "price": 980,
+      "oldPrice": 990
+    },
+    {
+      "id": 4,
+      "img": "https://themewagon.github.io/electro/img/product04.png",
+      "name": "Product name goes here",
+      "price": 980,
+      "oldPrice": 990
+    },
+    {
+      "id": 5,
+      "img": "https://themewagon.github.io/electro/img/product06.png",
+      "name": "Product name goes here",
+      "price": 980,
+      "oldPrice": 990
+    },
+    {
+      "id": 6,
+      "img": "https://themewagon.github.io/electro/img/product09.png",
+      "name": "Product name goes here",
+      "price": 980,
+      "oldPrice": 990
+    }
+  ]
+  
